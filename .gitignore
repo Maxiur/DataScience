@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 
 ClusteringAdvanced/data/
+Clustering/people_wiki.csv
